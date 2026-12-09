@@ -14,7 +14,7 @@
 
 ### 🚀 About Me
 
-I'm a passionate **Blockchain & AI Engineer** who loves building cutting-edge decentralized applications, intelligent systems, and scalable backend infrastructure.
+I'm a passionate **AI Engineer** who loves building cutting-edge decentralized applications, intelligent systems, and scalable backend infrastructure.
 
 With deep expertise in **Solidity**, **FastAPI**, and **AI/ML**, I create secure smart contracts, DeFi protocols, AI-powered solutions, and high-performance web services.
 
